@@ -1,0 +1,148 @@
+================================================================================
+🚀 FLYING CANDLE — BULLISH ONLY
+🔵 PAPER TRADING
+================================================================================
+Balance ₹100,000 | Lot 65 | R:R 1:3
+Instrument NSE:NIFTY26D0825700PE | Timeframe 5m
+================================================================================
+
+Start? (yes/no):  yes
+🌐 Flask running on http://0.0.0.0:5001/fetch_balance
+
+================================================================================
+📊 FLYING CANDLE STRATEGY — BULLISH ONLY
+🔵 PAPER TRADING
+================================================================================
+  Timeframe: 5-minute candles
+  1) Alert: last CLOSED candle GREEN, high < EMA5
+  2) Entry: LIVE TICK breaks alert high (+0.05) during the immediate next candle → LONG instantly (no waiting for candle close)
+  3) SL   : alert candle LOW
+  4) Target: entry + 3 × (entry − SL)  [1:3]
+  5) Exits: checked on EVERY websocket tick (live price hits SL / target)
+  6) No session/entry/square-off time limits — stop with Ctrl+C
+  7) Capital ₹100,000 | Lot size 65 | whole lots only
+================================================================================
+ * Serving Flask app '__main__'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.29.127:5001
+Press CTRL+C to quit
+✅ Loaded 280 historical candles for EMA warm-up
+
+🔌 Connecting...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+13:24:59 Price: 208.00 | Bal ₹100,000 | [PAPER]   
+📊 Candle 13:20 O:207.00 H:208.50 L:203.00 C:208.00
+
+
+🟢 BULLISH FLYING CANDLE DETECTED
+   Time: 2026-12-02 13:20
+   O=207.00 H=208.50 L=203.00 C=208.00
+   EMA5=212.66 (gap to high = 4.16)
+   ⏰ Only the NEXT candle may break 208.50 (entry on live tick >= 208.55)
+   🛑 SL = alert low 203.00
+
+
+🎯 BREAKOUT — LONG ENTRY (live tick, candle still running)
+   Alert High: 208.50 | Trigger: 208.55 | Entry (live): 208.90
+   SL: 203.00 (risk 5.90) | Target: 226.60 (1:3)
+   Lots: 7 | Qty: 455 | Capital: ₹95,049.50 (95.0% of balance)
+   Max risk ₹2,684.50 | Max reward ₹8,053.50
+📝 [PAPER] BUY 455 @ ₹208.90
+✅ [PAPER] Order ID: PAPER_20261202_132500_329993
+✅ LONG position created.
+13:29:59 Price: 211.95 | LONG @ 208.90 SL 203.00 TP 226.60 | Bal ₹100,000 | [PAPER]   
+📊 Candle 13:25 O:208.90 H:219.80 L:208.20 C:211.95
+13:32:22 Price: 204.00 | LONG @ 208.90 SL 203.00 TP 226.60 | Bal ₹100,000 | [PAPER]   
+📉 SELL 455 @ ₹201.95 (SL_HIT (alert LOW))
+📝 [PAPER] SELL 455 @ ₹201.95
+✅ [PAPER] Order ID: PAPER_20261202_133223_121495
+📊 TRADE CLOSED: ₹208.90 → ₹201.95 | P&L ₹-3,162.25 (-3.33%) | Balance ₹96,837.75
+13:34:59 Price: 214.50 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:30 O:211.95 H:215.55 L:195.50 C:214.50
+13:39:59 Price: 229.55 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:35 O:214.45 H:231.40 L:213.85 C:229.55
+13:44:59 Price: 229.50 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:40 O:230.65 H:240.20 L:226.75 C:229.50
+13:49:59 Price: 226.10 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:45 O:230.25 H:232.60 L:222.70 C:226.10
+13:54:59 Price: 223.00 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:50 O:226.10 H:227.00 L:214.75 C:223.00
+13:59:59 Price: 228.05 | Bal ₹96,838 | [PAPER]   
+📊 Candle 13:55 O:222.95 H:229.50 L:216.45 C:228.05
+14:04:59 Price: 233.90 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:00 O:227.60 H:237.00 L:225.05 C:233.90
+14:09:59 Price: 234.60 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:05 O:234.00 H:240.95 L:231.85 C:234.60
+14:14:59 Price: 223.70 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:10 O:234.50 H:236.45 L:218.20 C:223.70
+14:19:59 Price: 224.30 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:15 O:223.10 H:227.05 L:216.35 C:224.30
+14:24:59 Price: 227.50 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:20 O:224.30 H:233.70 L:221.95 C:227.50
+14:29:59 Price: 223.35 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:25 O:227.50 H:228.75 L:219.40 C:223.35
+14:34:59 Price: 202.55 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:30 O:223.30 H:225.60 L:198.50 C:202.55
+14:39:59 Price: 199.00 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:35 O:202.00 H:209.50 L:191.85 C:199.00
+14:44:59 Price: 203.00 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:40 O:198.80 H:205.90 L:195.55 C:203.00
+
+
+🟢 BULLISH FLYING CANDLE DETECTED
+   Time: 2026-12-02 14:40
+   O=198.80 H=205.90 L=195.55 C=203.00
+   EMA5=208.80 (gap to high = 2.90)
+   ⏰ Only the NEXT candle may break 205.90 (entry on live tick >= 205.95)
+   🛑 SL = alert low 195.55
+14:47:08 Price: 205.50 | Alert H:205.90 L:195.55 | Bal ₹96,838 | [PAPER]   
+
+🎯 BREAKOUT — LONG ENTRY (live tick, candle still running)
+   Alert High: 205.90 | Trigger: 205.95 | Entry (live): 206.20
+   SL: 195.55 (risk 10.65) | Target: 238.15 (1:3)
+   Lots: 7 | Qty: 455 | Capital: ₹93,821.00 (96.9% of balance)
+   Max risk ₹4,845.75 | Max reward ₹14,537.25
+📝 [PAPER] BUY 455 @ ₹206.20
+✅ [PAPER] Order ID: PAPER_20261202_144709_250155
+✅ LONG position created.
+14:49:59 Price: 209.05 | LONG @ 206.20 SL 195.55 TP 238.15 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:45 O:203.00 H:217.85 L:198.90 C:209.05
+14:54:59 Price: 211.90 | LONG @ 206.20 SL 195.55 TP 238.15 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:50 O:209.05 H:212.50 L:198.60 C:211.90
+14:59:59 Price: 228.45 | LONG @ 206.20 SL 195.55 TP 238.15 | Bal ₹96,838 | [PAPER]   
+📊 Candle 14:55 O:212.00 H:234.55 L:211.50 C:228.45
+15:04:59 Price: 226.80 | LONG @ 206.20 SL 195.55 TP 238.15 | Bal ₹96,838 | [PAPER]   
+📊 Candle 15:00 O:229.30 H:231.85 L:213.05 C:226.80
+15:08:30 Price: 237.75 | LONG @ 206.20 SL 195.55 TP 238.15 | Bal ₹96,838 | [PAPER]   
+📉 SELL 455 @ ₹238.35 (TARGET_HIT (1:3))
+📝 [PAPER] SELL 455 @ ₹238.35
+✅ [PAPER] Order ID: PAPER_20261202_150831_240630
+📊 TRADE CLOSED: ₹206.20 → ₹238.35 | P&L ₹+14,628.25 (+15.59%) | Balance ₹111,466.00
+15:09:59 Price: 228.30 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:05 O:226.15 H:239.80 L:221.50 C:228.30
+15:14:59 Price: 229.45 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:10 O:228.10 H:229.75 L:218.50 C:229.45
+15:19:59 Price: 229.55 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:15 O:229.45 H:230.70 L:220.50 C:229.55
+15:24:59 Price: 222.65 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:20 O:229.70 H:232.05 L:221.90 C:222.65
+15:29:59 Price: 223.50 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:25 O:222.75 H:225.80 L:216.35 C:223.50
+15:34:59 Price: 220.05 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:30 O:224.30 H:224.80 L:212.15 C:220.05
+15:39:59 Price: 215.65 | Bal ₹111,466 | [PAPER]   
+📊 Candle 15:35 O:220.50 H:226.00 L:213.50 C:215.65
+15:40:01 Price: 215.65 | Bal ₹111,466 | [PAPER]   
+❌ WS Error: Connection to remote host was lost.
+Attempting reconnect 1 of 10...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+
+📊 Candle 15:40 O:215.65 H:215.65 L:215.65 C:215.65
+17:20:19 Price: 215.65 | Bal ₹111,466 | [PAPER]   

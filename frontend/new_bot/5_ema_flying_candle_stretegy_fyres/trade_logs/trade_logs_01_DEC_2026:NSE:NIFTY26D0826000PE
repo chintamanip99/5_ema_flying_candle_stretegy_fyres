@@ -1,0 +1,230 @@
+
+
+
+
+
+
+
+
+Selection deleted
+# ================= START =================
+def start_live_trading():
+    global fyers_ws, fyers_auth
+
+    if not FYERS_ACCESS_TOKEN:
+        print("❌ FYERS_ACCESS_TOKEN not set. Run: export FYERS_ACCESS_TOKEN='your_token'")
+        return
+
+    fyers_auth = fyersModel.FyersModel(
+        client_id=FYERS_CLIENT_ID, token=FYERS_ACCESS_TOKEN,
+        is_async=False, log_path="./logs",
+    )
+
+    print("\n" + "=" * 80)
+    print("📊 FLYING CANDLE STRATEGY — BULLISH ONLY (candle-close logic, no time limits)")
+    print("🔵 PAPER TRADING" if PAPER_TRADING else "🔴 REAL TRADING")
+    print("=" * 80)
+    print(f"  Timeframe: {TIMEFRAME_MINUTES}-minute candles")
+    print("  1) Alert: last CLOSED candle GREEN, high < EMA5")
+    print(f"  2) Entry: next CLOSED candle high breaks alert high → LONG @ alert_high + {BREAKOUT_BUFFER}")
+    print("  3) SL   : alert candle LOW")
+    print(f"  4) Target: entry + {RISK_REWARD_RATIO} × (entry − SL)  [1:{RISK_REWARD_RATIO}]")
+    print("  5) Exits checked on candle close")
+    print("  6) No session/entry/square-off time limits — stop with Ctrl+C")
+    print(f"  7) Capital ₹{INITIAL_CAPITAL:,} | Lot size {BASE_LOT_SIZE} | whole lots only")
+    print("=" * 80)
+
+    load_history()
+
+    try:
+        fyers_ws = data_ws.FyersDataSocket(
+            access_token=f"{FYERS_CLIENT_ID}:{FYERS_ACCESS_TOKEN}",
+            log_path="./logs",
+            litemode=False,
+            write_to_file=False,
+            reconnect=True,
+            on_connect=onopen,
+            on_close=onclose,
+            on_error=onerror,
+            on_message=onmessage,
+            reconnect_retry=10,
+        )
+        print("\n🔌 Connecting...")
+        fyers_ws.connect()
+
+        # Run until the user stops it (Ctrl+C)
+        while True:
+            time.sleep(1)
+
+    except KeyboardInterrupt:
+        print("\n\n⏹️  Stopped by user")
+    except Exception as e:
+        print(f"\n❌ WS setup failed: {e}")
+        traceback.print_exc()
+    finally:
+        display_results()
+        if fyers_ws:
+            try:
+                fyers_ws.close_connection()
+            except Exception:
+                pass
+
+
+# ================= MAIN =================
+if __name__ == "__main__":
+    print("=" * 80)
+    print("🚀 FLYING CANDLE — BULLISH ONLY")
+    print("🔵 PAPER TRADING" if PAPER_TRADING else "🔴 REAL TRADING — REAL MONEY")
+    print("=" * 80)
+    print(f"Balance ₹{INITIAL_CAPITAL:,} | Lot {BASE_LOT_SIZE} | R:R 1:{RISK_REWARD_RATIO}")
+    print(f"Instrument {INSTRUMENT_KEY} | Timeframe {TIMEFRAME_MINUTES}m")
+    print("=" * 80)
+
+    if TIMEFRAME_MINUTES not in VALID_TIMEFRAMES:
+        print(f"❌ TIMEFRAME_MINUTES must be one of {VALID_TIMEFRAMES}")
+        sys.exit(1)
+
+    if input("\nStart? (yes/no): ").strip().lower() in ("yes", "y"):
+        # Start Flask in a background daemon thread
+        flask_thread = threading.Thread(target=run_flask, daemon=True)
+        flask_thread.start()
+        print("🌐 Flask running on http://0.0.0.0:5002/fetch_balance")
+        # Start trading (blocks the main thread)
+        start_live_trading()
+    else:
+        print("Cancelled.")
+================================================================================
+🚀 FLYING CANDLE — BULLISH ONLY
+🔵 PAPER TRADING
+================================================================================
+Balance ₹100,000 | Lot 65 | R:R 1:3
+Instrument NSE:NIFTY26D0826000PE | Timeframe 5m
+================================================================================
+
+Start? (yes/no):  yes
+🌐 Flask running on http://0.0.0.0:5002/fetch_balance
+
+================================================================================
+📊 FLYING CANDLE STRATEGY — BULLISH ONLY (candle-close logic, no time limits)
+🔵 PAPER TRADING
+================================================================================
+  Timeframe: 5-minute candles
+  1) Alert: last CLOSED candle GREEN, high < EMA5
+  2) Entry: next CLOSED candle high breaks alert high → LONG @ alert_high + 0.05
+  3) SL   : alert candle LOW
+  4) Target: entry + 3 × (entry − SL)  [1:3]
+  5) Exits checked on candle close
+  6) No session/entry/square-off time limits — stop with Ctrl+C
+  7) Capital ₹100,000 | Lot size 65 | whole lots only
+================================================================================
+ * Serving Flask app '__main__'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://192.168.29.127:5002
+Press CTRL+C to quit
+✅ Loaded 266 historical candles for EMA warm-up
+
+🔌 Connecting...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+12:13:30 Price: 243.00 | Bal ₹100,000 | [PAPER]   
+192.168.29.127 - - [01/Dec/2026 12:13:31] "GET / HTTP/1.1" 404 -
+12:13:36 Price: 242.10 | Bal ₹100,000 | [PAPER]   
+192.168.29.127 - - [01/Dec/2026 12:13:36] "GET /fetch_balance HTTP/1.1" 200 -
+12:14:59 Price: 237.75 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:10 O:243.10 H:245.00 L:236.90 C:237.75
+12:19:59 Price: 213.10 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:15 O:237.75 H:237.75 L:195.65 C:213.10
+12:24:59 Price: 195.10 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:20 O:213.65 H:221.70 L:194.00 C:195.10
+12:29:59 Price: 208.40 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:25 O:193.75 H:209.20 L:193.60 C:208.40
+
+
+🟢 BULLISH FLYING CANDLE DETECTED
+   Time: 2026-12-01 12:25
+   O=193.75 H=209.20 L=193.60 C=208.40
+   EMA5=218.67 (gap to high = 9.47)
+   ⏰ Only the NEXT candle may break 209.20
+   🛑 SL = alert low 193.60
+12:34:59 Price: 211.60 | Alert H:209.20 L:193.60 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:30 O:208.40 H:222.00 L:202.80 C:211.60
+
+🎯 BREAKOUT — LONG ENTRY (on candle close)
+   Alert High: 209.20 | Entry: 209.25
+   SL: 193.60 (risk 15.65) | Target: 256.20 (1:3)
+   Lots: 7 | Qty: 455 | Capital: ₹95,208.75 (95.2% of balance)
+   Max risk ₹7,120.75 | Max reward ₹21,362.25
+📝 [PAPER] BUY 455 @ ₹209.25
+✅ [PAPER] Order ID: PAPER_20261201_123500_277175
+✅ LONG position created.
+12:39:59 Price: 229.50 | LONG @ 209.25 SL 193.60 TP 256.20 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:35 O:211.60 H:230.85 L:209.00 C:229.50
+12:44:59 Price: 235.70 | LONG @ 209.25 SL 193.60 TP 256.20 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:40 O:229.50 H:238.05 L:222.35 C:235.70
+12:49:59 Price: 248.55 | LONG @ 209.25 SL 193.60 TP 256.20 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:45 O:235.70 H:251.15 L:235.05 C:248.55
+12:54:59 Price: 258.65 | LONG @ 209.25 SL 193.60 TP 256.20 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:50 O:248.05 H:266.20 L:245.50 C:258.65
+
+📉 SELL 455 @ ₹256.20 (TARGET_HIT (1:3))
+📝 [PAPER] SELL 455 @ ₹256.20
+✅ [PAPER] Order ID: PAPER_20261201_125500_296826
+📊 TRADE CLOSED: ₹209.25 → ₹256.20 | P&L ₹+21,362.25 (+22.44%) | Balance ₹121,362.25
+12:59:59 Price: 255.65 | Bal ₹121,362 | [PAPER]   
+📊 Candle 12:55 O:258.50 H:262.15 L:249.95 C:255.65
+13:02:26 Price: 259.45 | Bal ₹121,362 | [PAPER]   
+❌ WS Error: Connection to remote host was lost.
+Attempting reconnect 1 of 10...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+13:04:59 Price: 255.85 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:00 O:255.65 H:264.15 L:250.60 C:255.85
+13:09:59 Price: 237.45 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:05 O:255.85 H:260.75 L:236.45 C:237.45
+13:14:59 Price: 241.90 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:10 O:238.95 H:243.40 L:230.15 C:241.90
+
+
+🟢 BULLISH FLYING CANDLE DETECTED
+   Time: 2026-12-01 13:10
+   O=238.95 H=243.40 L=230.15 C=241.90
+   EMA5=244.31 (gap to high = 0.91)
+   ⏰ Only the NEXT candle may break 243.40
+   🛑 SL = alert low 230.15
+13:19:59 Price: 242.50 | Alert H:243.40 L:230.15 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:15 O:241.60 H:253.60 L:238.60 C:242.50
+
+🎯 BREAKOUT — LONG ENTRY (on candle close)
+   Alert High: 243.40 | Entry: 243.45
+   SL: 230.15 (risk 13.30) | Target: 283.35 (1:3)
+   Lots: 7 | Qty: 455 | Capital: ₹110,769.75 (91.3% of balance)
+   Max risk ₹6,051.50 | Max reward ₹18,154.50
+📝 [PAPER] BUY 455 @ ₹243.45
+✅ [PAPER] Order ID: PAPER_20261201_132000_346596
+✅ LONG position created.
+13:24:59 Price: 249.25 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:20 O:242.65 H:251.85 L:241.00 C:249.25
+13:29:59 Price: 237.90 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+📊 Candle 13:25 O:249.00 H:249.00 L:237.40 C:237.90
+13:30:45 Price: 244.10 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:30:45] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:14 Price: 231.05 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:14] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:14 Price: 236.00 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:15] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:15 Price: 234.50 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:15] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:16 Price: 235.15 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:16] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:16 Price: 233.90 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:17] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:17 Price: 233.85 | LONG @ 243.45 SL 230.15 TP 283.35 | Bal ₹121,362 | [PAPER]   
+127.0.0.1 - - [01/Dec/2026 13:34:17] "GET /fetch_balance HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:34:18] "GET /fetch_balance HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:34:18] "GET /fetch_balance HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 13:34:18] "GET /fetch_balance HTTP/1.1" 200 -

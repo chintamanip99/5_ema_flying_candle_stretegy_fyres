@@ -1,0 +1,211 @@
+
+
+
+
+
+
+
+
+        client_id=FYERS_CLIENT_ID, token=FYERS_ACCESS_TOKEN,
+        is_async=False, log_path="./logs",
+    )
+
+    print("\n" + "=" * 80)
+    print("📊 FLYING CANDLE STRATEGY — BULLISH ONLY")
+    print("🔵 PAPER TRADING" if PAPER_TRADING else "🔴 REAL TRADING")
+    print("=" * 80)
+    print(f"  Timeframe: {TIMEFRAME_MINUTES}-minute candles")
+    print("  1) Alert: last CLOSED candle GREEN, high < EMA5")
+    print(f"  2) Entry: LIVE TICK breaks alert high (+{BREAKOUT_BUFFER}) during the immediate "
+          f"next candle → LONG instantly (no waiting for candle close)")
+    print("  3) SL   : alert candle LOW")
+    print(f"  4) Target: entry + {RISK_REWARD_RATIO} × (entry − SL)  [1:{RISK_REWARD_RATIO}]")
+    print("  5) Exits: checked on EVERY websocket tick (live price hits SL / target)")
+    print("  6) No session/entry/square-off time limits — stop with Ctrl+C")
+    print(f"  7) Capital ₹{INITIAL_CAPITAL:,} | Lot size {BASE_LOT_SIZE} | whole lots only")
+    print("=" * 80)
+
+    load_history()
+
+    try:
+        fyers_ws = data_ws.FyersDataSocket(
+            access_token=f"{FYERS_CLIENT_ID}:{FYERS_ACCESS_TOKEN}",
+            log_path="./logs",
+            litemode=False,
+            write_to_file=False,
+            reconnect=True,
+            on_connect=onopen,
+            on_close=onclose,
+            on_error=onerror,
+            on_message=onmessage,
+            reconnect_retry=10,
+        )
+        print("\n🔌 Connecting...")
+        fyers_ws.connect()
+
+        # Run until the user stops it (Ctrl+C)
+        while True:
+            time.sleep(1)
+
+    except KeyboardInterrupt:
+        print("\n\n⏹️  Stopped by user")
+    except Exception as e:
+        print(f"\n❌ WS setup failed: {e}")
+        traceback.print_exc()
+    finally:
+        display_results()
+        if fyers_ws:
+            try:
+                fyers_ws.close_connection()
+            except Exception:
+                pass
+
+
+# ================= MAIN =================
+if __name__ == "__main__":
+    print("=" * 80)
+    print("🚀 FLYING CANDLE — BULLISH ONLY")
+    print("🔵 PAPER TRADING" if PAPER_TRADING else "🔴 REAL TRADING — REAL MONEY")
+    print("=" * 80)
+    print(f"Balance ₹{INITIAL_CAPITAL:,} | Lot {BASE_LOT_SIZE} | R:R 1:{RISK_REWARD_RATIO}")
+    print(f"Instrument {INSTRUMENT_KEY} | Timeframe {TIMEFRAME_MINUTES}m")
+    print("=" * 80)
+
+    if TIMEFRAME_MINUTES not in VALID_TIMEFRAMES:
+        print(f"❌ TIMEFRAME_MINUTES must be one of {VALID_TIMEFRAMES}")
+        sys.exit(1)
+
+    if input("\nStart? (yes/no): ").strip().lower() in ("yes", "y"):
+        # Start Flask in a background daemon thread
+        flask_thread = threading.Thread(target=run_flask, daemon=True)
+        flask_thread.start()
+        print("🌐 Flask running on http://0.0.0.0:5002/fetch_balance")
+        # Start trading (blocks the main thread)
+        start_live_trading()
+    else:
+        print("Cancelled.")
+================================================================================
+🚀 FLYING CANDLE — BULLISH ONLY
+🔵 PAPER TRADING
+================================================================================
+Balance ₹100,000 | Lot 65 | R:R 1:3
+Instrument NSE:NIFTY26D0825700CE | Timeframe 5m
+================================================================================
+
+Start? (yes/no):  yes
+🌐 Flask running on http://0.0.0.0:5002/fetch_balance
+
+================================================================================
+📊 FLYING CANDLE STRATEGY — BULLISH ONLY
+🔵 PAPER TRADING
+================================================================================
+  Timeframe: 5-minute candles
+  1) Alert: last CLOSED candle GREEN, high < EMA5
+  2) Entry: LIVE TICK breaks alert high (+0.05) during the immediate next candle → LONG instantly (no waiting for candle close)
+  3) SL   : alert candle LOW
+  4) Target: entry + 3 × (entry − SL)  [1:3]
+  5) Exits: checked on EVERY websocket tick (live price hits SL / target)
+  6) No session/entry/square-off time limits — stop with Ctrl+C
+  7) Capital ₹100,000 | Lot size 65 | whole lots only
+================================================================================
+ * Serving Flask app '__main__'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://192.168.29.127:5002
+Press CTRL+C to quit
+✅ Loaded 255 historical candles for EMA warm-up
+
+🔌 Connecting...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+11:19:59 Price: 182.00 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:15 O:177.60 H:182.95 L:176.30 C:182.00
+11:24:59 Price: 182.10 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:20 O:182.00 H:184.25 L:173.50 C:182.10
+11:29:59 Price: 190.05 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:25 O:181.85 H:191.40 L:178.80 C:190.05
+11:34:59 Price: 187.65 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:30 O:190.05 H:192.30 L:184.20 C:187.65
+11:39:59 Price: 182.10 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:35 O:187.65 H:189.55 L:177.70 C:182.10
+11:44:59 Price: 184.20 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:40 O:182.35 H:194.65 L:180.20 C:184.20
+11:49:59 Price: 170.70 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:45 O:184.20 H:186.20 L:167.95 C:170.70
+11:54:59 Price: 168.65 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:50 O:170.70 H:176.25 L:166.45 C:168.65
+11:59:59 Price: 163.00 | Bal ₹100,000 | [PAPER]   
+📊 Candle 11:55 O:168.65 H:168.95 L:161.65 C:163.00
+12:04:59 Price: 157.05 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:00 O:163.00 H:164.00 L:156.50 C:157.05
+12:09:59 Price: 157.60 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:05 O:157.20 H:159.35 L:153.15 C:157.60
+
+
+🟢 BULLISH FLYING CANDLE DETECTED
+   Time: 2026-12-02 12:05
+   O=157.20 H=159.35 L=153.15 C=157.60
+   EMA5=163.70 (gap to high = 4.35)
+   ⏰ Only the NEXT candle may break 159.35 (entry on live tick >= 159.40)
+   🛑 SL = alert low 153.15
+12:10:42 Price: 159.15 | Alert H:159.35 L:153.15 | Bal ₹100,000 | [PAPER]   
+
+🎯 BREAKOUT — LONG ENTRY (live tick, candle still running)
+   Alert High: 159.35 | Trigger: 159.40 | Entry (live): 159.50
+   SL: 153.15 (risk 6.35) | Target: 178.55 (1:3)
+   Lots: 9 | Qty: 585 | Capital: ₹93,307.50 (93.3% of balance)
+   Max risk ₹3,714.75 | Max reward ₹11,144.25
+📝 [PAPER] BUY 585 @ ₹159.50
+✅ [PAPER] Order ID: PAPER_20261202_121042_471644
+✅ LONG position created.
+12:14:59 Price: 166.00 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:10 O:157.80 H:171.30 L:157.10 C:166.00
+12:19:59 Price: 161.85 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:15 O:166.00 H:166.00 L:157.00 C:161.85
+12:24:59 Price: 163.55 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:20 O:161.85 H:167.00 L:159.20 C:163.55
+12:27:17 Price: 166.80 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   Attempting reconnect 1 of 10...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+12:29:59 Price: 159.00 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:25 O:163.55 H:167.95 L:158.80 C:159.00
+12:34:59 Price: 171.85 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📊 Candle 12:30 O:159.00 H:172.40 L:159.00 C:171.85
+12:38:20 Price: 178.10 | LONG @ 159.50 SL 153.15 TP 178.55 | Bal ₹100,000 | [PAPER]   
+📉 SELL 585 @ ₹179.15 (TARGET_HIT (1:3))
+📝 [PAPER] SELL 585 @ ₹179.15
+✅ [PAPER] Order ID: PAPER_20261202_123821_113989
+📊 TRADE CLOSED: ₹159.50 → ₹179.15 | P&L ₹+11,495.25 (+12.32%) | Balance ₹111,495.25
+12:39:59 Price: 184.30 | Bal ₹111,495 | [PAPER]   
+📊 Candle 12:35 O:171.55 H:186.95 L:168.50 C:184.30
+12:44:59 Price: 185.85 | Bal ₹111,495 | [PAPER]   
+📊 Candle 12:40 O:183.95 H:187.90 L:179.05 C:185.85
+12:49:59 Price: 180.35 | Bal ₹111,495 | [PAPER]   
+📊 Candle 12:45 O:185.85 H:194.00 L:177.00 C:180.35
+12:54:59 Price: 182.00 | Bal ₹111,495 | [PAPER]   
+📊 Candle 12:50 O:180.50 H:194.95 L:178.75 C:182.00
+12:59:59 Price: 186.70 | Bal ₹111,495 | [PAPER]   
+📊 Candle 12:55 O:182.00 H:189.95 L:177.95 C:186.70
+13:04:59 Price: 189.50 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:00 O:186.70 H:190.10 L:182.40 C:189.50
+13:09:59 Price: 193.70 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:05 O:189.50 H:194.30 L:185.60 C:193.70
+13:13:34 Price: 188.50 | Bal ₹111,495 | [PAPER]   
+❌ WS Error: Connection to remote host was lost.
+Attempting reconnect 1 of 10...
+✅ WebSocket opened
+✅ Subscribed
+✅ Subscription OK
+13:14:59 Price: 192.55 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:10 O:193.75 H:198.55 L:187.10 C:192.55
+13:19:59 Price: 193.80 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:15 O:192.55 H:200.90 L:189.95 C:193.80
+13:24:59 Price: 194.00 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:20 O:193.80 H:197.80 L:182.20 C:194.00
+13:29:59 Price: 190.35 | Bal ₹111,495 | [PAPER]   
+📊 Candle 13:25 O:194.00 H:194.35 L:184.15 C:190.35
+13:32:39 Price: 199.45 | Bal ₹111,495 | [PAPER] 
