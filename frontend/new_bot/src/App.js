@@ -3,7 +3,7 @@ import './App.css';
 
 const ENDPOINTS = [
   { id: 'port5001', label: 'Strategy A', url: 'https://nearby-results-rating-launches.trycloudflare.com/fetch_balance' },
-  { id: 'port5002', label: 'Strategy B', url: 'http://192.168.29.127:5002/fetch_balance' },
+  { id: 'port5002', label: 'Strategy B', url: 'https://cartridge-respond-ships-paragraph.trycloudflare.com/fetch_balance' },
 ];
 
 const fmt = (n, digits = 2) =>
