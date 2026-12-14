@@ -2,8 +2,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import './App.css';
 
 const ENDPOINTS = [
-  { id: 'port5001', label: 'Strategy A', url: 'http://3.25.196.204:5001/fetch_balance' },
-  { id: 'port5002', label: 'Strategy B', url: 'http://3.25.196.204:5002/fetch_balance' },
+  { id: 'port5001', label: 'Strategy A', url: 'https://solution-statements-printed-participants.trycloudflare.com/fetch_balance' },
+  { id: 'port5002', label: 'Strategy B', url: 'https://massachusetts-adjust-mariah-memphis.trycloudflare.com/fetch_balance' },
 ];
 
 const fmt = (n, digits = 2) =>
