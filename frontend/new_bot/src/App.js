@@ -46,12 +46,17 @@ function PositionCard({ position, lastPrice }) {
     ? lastPrice - position.sl_price
     : position.sl_price - lastPrice;
 
-  const progress = (() => {
-    const range = Math.abs(position.target_price - position.entry_price);
+  // Bar spans SL (0%) -> Target (100%); works for both LONG and SHORT
+  const toPct = (price) => {
+    const range = position.target_price - position.sl_price;
     if (!range) return 0;
-    const moved = isLong ? lastPrice - position.entry_price : position.entry_price - lastPrice;
-    return Math.max(0, Math.min(100, (moved / range) * 100));
-  })();
+    return Math.max(0, Math.min(100, ((price - position.sl_price) / range) * 100));
+  };
+  const entryPct = toPct(position.entry_price);
+  const progress = toPct(lastPrice);
+  const fillLeft = Math.min(entryPct, progress);
+  const fillWidth = Math.abs(progress - entryPct);
+  const inProfit = unrealized >= 0;
 
   return (
     <div className={`position-card ${isLong ? 'long' : 'short'}`}>
@@ -66,12 +71,15 @@ function PositionCard({ position, lastPrice }) {
       <div className="progress-wrap">
         <div className="progress-labels">
           <span>SL {fmt(position.sl_price)}</span>
-          <span>Entry {fmt(position.entry_price)}</span>
+          <span className="progress-entry-label" style={{ left: `${entryPct}%` }}>Entry {fmt(position.entry_price)}</span>
           <span>Target {fmt(position.target_price)}</span>
         </div>
         <div className="progress-track">
-          <div className="progress-fill" style={{ width: `${progress}%` }} />
-          <div className="progress-marker entry" style={{ left: `${isLong ? 0 : 100}%` }} />
+          <div
+            className={`progress-fill ${inProfit ? 'profit' : 'loss'}`}
+            style={{ left: `${fillLeft}%`, width: `${fillWidth}%` }}
+          />
+          <div className="progress-marker entry" style={{ left: `${entryPct}%` }} />
           <div
             className="progress-marker current"
             style={{ left: `${progress}%` }}
