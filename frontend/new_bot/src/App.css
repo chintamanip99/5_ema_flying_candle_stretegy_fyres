@@ -238,8 +238,10 @@ body {
 .progress-wrap { margin-bottom: 16px; }
 
 .progress-labels {
+  position: relative;
   display: flex;
   justify-content: space-between;
+  height: 1em;
   font-size: 0.72rem;
   color: #8b98a5;
   margin-bottom: 6px;
@@ -253,6 +255,8 @@ body {
 }
 
 .progress-fill {
+  position: absolute;
+  top: 0;
   height: 100%;
   background: linear-gradient(90deg, #2563eb, #4ade80);
   border-radius: 4px;
@@ -330,3 +334,10 @@ body {
   .position-grid { grid-template-columns: repeat(2, 1fr); }
   .panels { grid-template-columns: 1fr; }
 }
+.progress-entry-label {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.progress-fill.profit { background: linear-gradient(90deg, #2563eb, #4ade80); }
+.progress-fill.loss { background: linear-gradient(90deg, #f87171, #b91c1c); }
