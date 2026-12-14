@@ -3,7 +3,7 @@ import './App.css';
 
 const ENDPOINTS = [
   { id: 'port5001', label: 'Strategy A', url: 'https://perch-obstinate-fanning.ngrok-free.dev/fetch_balance' },
-  { id: 'port5002', label: 'Strategy B', url: 'https://alaska-patrick-stadium-minus.trycloudflare.com/fetch_balance' },
+  { id: 'port5002', label: 'Strategy B', url: 'https://creating-spin-country-gaps.trycloudflare.com/fetch_balance' },
 ];
 
 const fmt = (n, digits = 2) =>
