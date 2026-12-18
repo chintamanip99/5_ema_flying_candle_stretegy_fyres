@@ -1,11 +1,30 @@
 /* App.css */
+
+:root {
+  --bg: #0f1720;
+  --surface: #17212b;
+  --surface-inner: #101a23;
+  --surface-track: #1c2a36;
+  --border: #22303c;
+  --text: #e6edf3;
+  --text-muted: #8b98a5;
+  --text-faint: #6b7a88;
+  --pos: #4ade80;
+  --neg: #f87171;
+  --blue: #2563eb;
+  --blue-light: #93c5fd;
+  --amber: #fbbf24;
+  --amber-bg: rgba(251, 191, 36, 0.08);
+  --amber-border: rgba(251, 191, 36, 0.4);
+}
+
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background: #0f1720;
-  color: #e6edf3;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .app {
@@ -14,6 +33,7 @@ body {
   padding: 24px;
 }
 
+/* ================= HEADER ================= */
 .app-header {
   display: flex;
   justify-content: space-between;
@@ -30,7 +50,7 @@ body {
 
 .subtitle {
   margin: 4px 0 0;
-  color: #8b98a5;
+  color: var(--text-muted);
   font-size: 0.85rem;
 }
 
@@ -50,7 +70,7 @@ body {
 }
 
 .refresh-btn {
-  background: #2563eb;
+  background: var(--blue);
   color: white;
   border: none;
   padding: 10px 18px;
@@ -63,12 +83,13 @@ body {
 
 .refresh-btn:hover { background: #1d4ed8; }
 
+/* ================= TOTALS BAR ================= */
 .totals-bar {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
-  background: #17212b;
-  border: 1px solid #22303c;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 16px 20px;
   margin-bottom: 24px;
@@ -84,13 +105,15 @@ body {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #8b98a5;
+  color: var(--text-muted);
 }
 
 .totals-bar strong {
   font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
 }
 
+/* ================= PANELS ================= */
 .panels {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
@@ -98,8 +121,8 @@ body {
 }
 
 .panel {
-  background: #17212b;
-  border: 1px solid #22303c;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 20px;
 }
@@ -125,8 +148,8 @@ body {
   border-radius: 6px;
 }
 
-.mode-badge.paper { background: #3b2f0b; color: #fbbf24; }
-.mode-badge.live { background: #422006; color: #f97316; }
+.mode-badge.paper { background: #3b2f0b; color: var(--amber); }
+.mode-badge.live  { background: #422006; color: #f97316; }
 
 .stale-badge {
   font-size: 0.7rem;
@@ -134,9 +157,26 @@ body {
   padding: 3px 8px;
   border-radius: 6px;
   background: #4a1d1d;
-  color: #f87171;
+  color: var(--neg);
 }
 
+.alert-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #1f1300;
+  animation: alert-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes alert-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+
+/* ================= STAT CARDS ================= */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -145,8 +185,8 @@ body {
 }
 
 .stat-card {
-  background: #101a23;
-  border: 1px solid #22303c;
+  background: var(--surface-inner);
+  border: 1px solid var(--border);
   border-radius: 10px;
   padding: 14px;
 }
@@ -155,7 +195,7 @@ body {
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #8b98a5;
+  color: var(--text-muted);
   margin-bottom: 6px;
 }
 
@@ -167,38 +207,152 @@ body {
 
 .stat-sub {
   font-size: 0.75rem;
-  color: #8b98a5;
+  color: var(--text-muted);
   margin-top: 4px;
 }
 
-.tone-pos .stat-value { color: #4ade80; }
-.tone-neg .stat-value { color: #f87171; }
+.tone-pos .stat-value { color: var(--pos); }
+.tone-neg .stat-value { color: var(--neg); }
 
 .section-title {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #8b98a5;
+  color: var(--text-muted);
   margin: 0 0 10px;
 }
 
+/* ================= ALERT CANDLE CARD ================= */
+.alert-card {
+  background: var(--amber-bg);
+  border: 1px solid var(--amber-border);
+  border-left: 3px solid var(--amber);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.alert-card.empty {
+  background: var(--surface-inner);
+  border: 1px dashed var(--border);
+  text-align: center;
+  color: var(--text-muted);
+  padding: 20px;
+}
+
+.alert-card.empty h4 {
+  margin: 0 0 4px;
+  font-weight: 500;
+}
+
+.alert-card.empty p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+
+.alert-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.badge-alert {
+  background: var(--amber);
+  color: #1f1300;
+}
+
+.alert-waiting  { background: rgba(37, 99, 235, 0.18); color: var(--blue-light); }
+.alert-watching { background: rgba(74, 222, 128, 0.16); color: var(--pos); }
+
+.alert-time {
+  margin-left: auto;
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  font-family: monospace;
+}
+
+.alert-trigger {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.alert-trigger span {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.alert-trigger strong {
+  font-size: 1.4rem;
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.alert-trigger em {
+  font-style: normal;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.alert-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px 14px;
+}
+
+.alert-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.alert-grid span {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.alert-grid strong {
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.alert-window {
+  margin-top: 12px;
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  font-family: monospace;
+}
+
+/* ================= POSITION CARD ================= */
 .position-card {
-  background: #101a23;
-  border: 1px solid #22303c;
+  background: var(--surface-inner);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 16px;
 }
 
-.position-card.long { border-left: 3px solid #4ade80; }
-.position-card.short { border-left: 3px solid #f87171; }
+.position-card.long  { border-left: 3px solid var(--pos); }
+.position-card.short { border-left: 3px solid var(--neg); }
 
 .position-card.empty {
   text-align: center;
-  color: #8b98a5;
+  color: var(--text-muted);
   padding: 28px;
 }
 
-.position-card.empty h4 { margin: 0; font-weight: 500; }
+.position-card.empty h4 {
+  margin: 0;
+  font-weight: 500;
+}
 
 .position-header {
   display: flex;
@@ -216,25 +370,26 @@ body {
   letter-spacing: 0.05em;
 }
 
-.badge-long { background: #14351f; color: #4ade80; }
-.badge-short { background: #3a1717; color: #f87171; }
+.badge-long  { background: #14351f; color: var(--pos); }
+.badge-short { background: #3a1717; color: var(--neg); }
 
 .status-badge {
   font-size: 0.7rem;
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 6px;
-  background: #1c2a36;
-  color: #93c5fd;
+  background: var(--surface-track);
+  color: var(--blue-light);
 }
 
 .order-id {
   margin-left: auto;
   font-size: 0.7rem;
-  color: #6b7a88;
+  color: var(--text-faint);
   font-family: monospace;
 }
 
+/* ---------- SL -> Target progress bar ---------- */
 .progress-wrap { margin-bottom: 16px; }
 
 .progress-labels {
@@ -243,14 +398,20 @@ body {
   justify-content: space-between;
   height: 1em;
   font-size: 0.72rem;
-  color: #8b98a5;
+  color: var(--text-muted);
   margin-bottom: 6px;
+}
+
+.progress-entry-label {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
 }
 
 .progress-track {
   position: relative;
   height: 8px;
-  background: #1c2a36;
+  background: var(--surface-track);
   border-radius: 4px;
 }
 
@@ -258,10 +419,12 @@ body {
   position: absolute;
   top: 0;
   height: 100%;
-  background: linear-gradient(90deg, #2563eb, #4ade80);
   border-radius: 4px;
-  transition: width 0.4s ease;
+  transition: width 0.4s ease, left 0.4s ease;
 }
+
+.progress-fill.profit { background: linear-gradient(90deg, #2563eb, #4ade80); }
+.progress-fill.loss   { background: linear-gradient(90deg, #f87171, #b91c1c); }
 
 .progress-marker {
   position: absolute;
@@ -269,7 +432,7 @@ body {
   transform: translate(-50%, -50%);
   width: 2px;
   height: 16px;
-  background: #e6edf3;
+  background: var(--text);
   border-radius: 1px;
 }
 
@@ -277,10 +440,11 @@ body {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #fbbf24;
-  border: 2px solid #101a23;
+  background: var(--amber);
+  border: 2px solid var(--surface-inner);
 }
 
+/* ---------- Position details ---------- */
 .position-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -297,7 +461,7 @@ body {
   font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #8b98a5;
+  color: var(--text-muted);
 }
 
 .position-grid strong {
@@ -305,39 +469,41 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-.pos { color: #4ade80; }
-.neg { color: #f87171; }
-
 .entry-time {
   margin-top: 12px;
   font-size: 0.72rem;
-  color: #6b7a88;
+  color: var(--text-faint);
   font-family: monospace;
 }
 
-.loading, .error {
+/* ================= SHARED HELPERS ================= */
+.pos { color: var(--pos); }
+.neg { color: var(--neg); }
+
+.loading,
+.error {
   padding: 24px;
   text-align: center;
   border-radius: 10px;
 }
 
-.loading { color: #8b98a5; }
+.loading { color: var(--text-muted); }
 
 .error {
-  color: #f87171;
+  color: var(--neg);
   background: #3a1717;
 }
 
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .totals-bar { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 600px) {
+  .app { padding: 16px; }
   .totals-bar { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: 1fr; }
   .position-grid { grid-template-columns: repeat(2, 1fr); }
+  .alert-grid { grid-template-columns: repeat(2, 1fr); }
   .panels { grid-template-columns: 1fr; }
 }
-.progress-entry-label {
-  position: absolute;
-  transform: translateX(-50%);
-  white-space: nowrap;
-}
-.progress-fill.profit { background: linear-gradient(90deg, #2563eb, #4ade80); }
-.progress-fill.loss { background: linear-gradient(90deg, #f87171, #b91c1c); }
