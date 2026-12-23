@@ -292,8 +292,8 @@ import React, { useState, useEffect, useCallback } from 'react';
 import './App.css';
 
 const ENDPOINTS = [
-  { id: 'port5001', label: 'Strategy A', url: 'https://exploring-league-distribute-reggae.trycloudflare.com/fetch_balance' },
-  { id: 'port5002', label: 'Strategy B', url: 'https://browser-measured-logan-money.trycloudflare.com/fetch_balance' },
+  { id: 'port5001', label: 'Strategy A', url: 'http://192.168.29.127:5001/fetch_balance' },
+  { id: 'port5002', label: 'Strategy B', url: 'http://192.168.29.127:5002/fetch_balance' },
 ];
 
 const fmt = (n, digits = 2) =>
