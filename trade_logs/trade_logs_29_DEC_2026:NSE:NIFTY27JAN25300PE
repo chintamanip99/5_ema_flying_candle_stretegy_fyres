@@ -1,0 +1,717 @@
+PE | NSE:NIFTY27JAN25300PE | PAPER | shared capital 100,000 | RR 2:3
+Start? (yes/no):  yes
+
+[PE 12:09:16] Loaded 424 closed candles
+
+[PE 12:09:16] Candle 12:00 O:277.8 H:287.5 L:276.0 C:284.0 EMA5:279.65 green=True high<EMA=False
+ * Serving Flask app '__main__'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://192.168.29.127:5002
+Press CTRL+C to quit
+
+[PE 12:09:19] Subscribed to NSE:NIFTY27JAN25300PE
+12:09:20 LTP 292.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:09:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:09:30 LTP 292.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:09:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:09:40 LTP 292.8 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:09:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:09:50 LTP 293.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:09:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:10:00 LTP 293.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:10:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:10:01 LTP 293.45 | waiting   
+[PE 12:10:01] Candle 12:05 O:284.55 H:294.0 L:281.4 C:293.45 EMA5:284.25 green=True high<EMA=False
+12:10:10 LTP 294.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:10:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:10:20 LTP 293.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:10:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:10:30 LTP 291.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:10:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:10:40 LTP 291.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:10:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:11:09 LTP 295.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:11:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:11:22 LTP 295.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:11:23] "GET /fetch_balance HTTP/1.1" 200 -
+12:11:29 LTP 293.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:11:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:11:39 LTP 296.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:11:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:11:49 LTP 295.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:11:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:12:00 LTP 295.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:12:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:12:10 LTP 296.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:12:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:12:20 LTP 295.2 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:12:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:05 LTP 293.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:13:05] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:09 LTP 291.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:13:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:19 LTP 293.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:13:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:30 LTP 291.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:13:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:39 LTP 291.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:13:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:49 LTP 291.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:13:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:13:59 LTP 292.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:14:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:14:09 LTP 292.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:14:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:15:01 LTP 293.8 | waiting    
+[PE 12:15:01] Candle 12:10 O:294.45 H:297.05 L:290.15 C:293.15 EMA5:287.21 green=False high<EMA=False
+12:15:09 LTP 295.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:15:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:16:09 LTP 298.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:16:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:17:08 LTP 297.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:17:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:17:20 LTP 297.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:17:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:17:30 LTP 297.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:17:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:17:40 LTP 297.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:17:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:17:50 LTP 298.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:17:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:18:00 LTP 297.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:18:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:18:10 LTP 298.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:18:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:18:20 LTP 298.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:18:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:18:29 LTP 297.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:18:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:19:09 LTP 300.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:19:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:19:38 LTP 301.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:19:38] "GET /fetch_balance HTTP/1.1" 200 -
+12:19:39 LTP 301.8 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:19:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:19:50 LTP 301.5 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:19:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:19:59 LTP 301.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:20:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:20:01 LTP 301.65 | waiting   
+[PE 12:20:01] Candle 12:15 O:293.8 H:302.9 L:293.7 C:301.65 EMA5:292.03 green=True high<EMA=False
+12:20:09 LTP 300.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:20:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:20:19 LTP 300.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:20:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:20:29 LTP 301.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:20:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:21:09 LTP 308.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:21:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:22:09 LTP 306.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:22:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:23:09 LTP 306.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:23:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:24:09 LTP 306.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:24:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:25:00 LTP 309.1 | waiting    
+[PE 12:25:01] Candle 12:20 O:301.35 H:310.0 L:300.0 C:309.1 EMA5:297.72 green=True high<EMA=False
+12:25:08 LTP 308.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:25:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:26:09 LTP 308.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:26:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:27:08 LTP 311.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:27:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:28:09 LTP 311.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:28:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:29:09 LTP 313.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:29:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:30:00 LTP 313.0 | waiting    
+[PE 12:30:01] Candle 12:25 O:308.95 H:314.75 L:306.7 C:313.0 EMA5:302.81 green=True high<EMA=False
+12:30:08 LTP 314.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:30:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:31:09 LTP 318.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:31:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:32:09 LTP 309.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:32:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:09 LTP 307.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:33:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:22 LTP 307.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:33:23] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:30 LTP 310.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:33:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:40 LTP 309.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:33:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:50 LTP 309.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:33:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:33:59 LTP 308.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:34:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:34:09 LTP 307.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:34:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:34:19 LTP 307.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:34:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:35:01 LTP 307.05 | waiting   
+[PE 12:35:01] Candle 12:30 O:312.75 H:320.25 L:303.75 C:305.8 EMA5:303.81 green=False high<EMA=False
+12:35:09 LTP 307.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:35:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:36:09 LTP 302.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:36:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:37:08 LTP 297.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:37:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:38:09 LTP 299.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:38:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:39:09 LTP 303.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:39:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:40:00 LTP 301.85 | waiting   
+[PE 12:40:01] Candle 12:35 O:306.05 H:308.05 L:295.3 C:301.9 EMA5:303.17 green=False high<EMA=False
+12:40:08 LTP 301.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:40:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:40:50 LTP 300.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:40:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:40:59 LTP 300.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:40:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:09 LTP 301.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:41:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:19 LTP 301.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:41:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:29 LTP 301.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:41:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:39 LTP 301.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:41:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:49 LTP 302.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:41:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:41:59 LTP 302.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:41:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:09 LTP 303.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:42:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:19 LTP 303.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:42:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:29 LTP 303.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:42:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:39 LTP 303.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:42:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:49 LTP 305.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:42:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:42:58 LTP 306.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:42:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:08 LTP 307.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:43:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:19 LTP 307.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:43:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:29 LTP 306.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:43:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:39 LTP 308.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:43:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:49 LTP 307.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:43:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:43:59 LTP 308.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:43:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:09 LTP 306.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:44:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:19 LTP 307.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:44:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:29 LTP 305.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:44:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:39 LTP 306.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:44:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:49 LTP 305.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:44:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:44:59 LTP 305.2 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:44:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:00 LTP 305.7 | waiting   
+[PE 12:45:01] Candle 12:40 O:301.85 H:308.75 L:299.7 C:305.5 EMA5:303.95 green=True high<EMA=False
+12:45:09 LTP 306.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:45:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:19 LTP 307.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:45:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:29 LTP 306.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:45:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:39 LTP 307.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:45:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:49 LTP 305.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:45:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:45:58 LTP 306.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:45:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:09 LTP 304.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:46:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:19 LTP 303.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:46:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:29 LTP 303.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:46:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:39 LTP 302.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:46:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:49 LTP 302.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:46:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:46:59 LTP 302.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:46:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:09 LTP 301.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:47:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:19 LTP 303.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:47:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:29 LTP 303.4 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:47:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:39 LTP 301.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:47:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:49 LTP 300.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:47:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:47:59 LTP 301.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:47:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:09 LTP 301.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:48:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:19 LTP 302.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:48:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:29 LTP 301.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:48:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:38 LTP 301.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:48:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:48 LTP 301.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:48:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:48:59 LTP 303.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:48:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:09 LTP 304.3 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:49:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:19 LTP 306.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:49:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:30 LTP 305.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:49:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:40 LTP 306.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:49:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:49 LTP 305.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:49:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:49:59 LTP 305.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:49:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:01 LTP 305.5 | waiting   
+[PE 12:50:01] Candle 12:45 O:305.5 H:307.9 L:300.2 C:305.5 EMA5:304.47 green=False high<EMA=False
+12:50:09 LTP 305.8 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:50:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:19 LTP 304.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:50:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:29 LTP 304.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:50:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:39 LTP 302.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:50:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:49 LTP 302.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:50:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:50:58 LTP 304.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:50:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:08 LTP 305.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:51:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:19 LTP 305.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:51:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:29 LTP 306.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:51:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:39 LTP 306.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:51:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:49 LTP 307.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:51:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:51:59 LTP 308.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:51:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:09 LTP 306.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:52:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:19 LTP 307.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:52:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:29 LTP 307.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:52:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:39 LTP 307.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:52:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:49 LTP 308.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:52:49] "GET /fetch_balance HTTP/1.1" 200 -
+12:52:59 LTP 308.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:52:59] "GET /fetch_balance HTTP/1.1" 200 -
+12:53:09 LTP 308.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:53:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:53:19 LTP 307.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:53:19] "GET /fetch_balance HTTP/1.1" 200 -
+12:53:28 LTP 307.9 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:53:29] "GET /fetch_balance HTTP/1.1" 200 -
+12:53:39 LTP 306.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:53:39] "GET /fetch_balance HTTP/1.1" 200 -
+12:53:50 LTP 307.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:53:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:00 LTP 307.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:54:00] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:10 LTP 308.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:54:10] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:20 LTP 308.2 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:54:20] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:30 LTP 305.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:54:30] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:40 LTP 305.6 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:54:40] "GET /fetch_balance HTTP/1.1" 200 -
+12:54:50 LTP 304.7 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:54:50] "GET /fetch_balance HTTP/1.1" 200 -
+12:55:01 LTP 305.25 | waiting   
+[PE 12:55:01] Candle 12:50 O:305.5 H:308.65 L:301.9 C:305.25 EMA5:304.73 green=False high<EMA=False
+12:55:09 LTP 306.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:55:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:56:08 LTP 306.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:56:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:57:09 LTP 308.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:57:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:58:09 LTP 305.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 12:58:09] "GET /fetch_balance HTTP/1.1" 200 -
+12:59:09 LTP 305.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 12:59:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:00:01 LTP 308.1 | waiting    
+[PE 13:00:01] Candle 12:55 O:306.1 H:308.1 L:301.95 C:308.1 EMA5:305.85 green=True high<EMA=False
+13:00:09 LTP 308.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:00:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:01:09 LTP 310.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:01:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:02:09 LTP 316.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:02:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:03:08 LTP 317.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:03:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:04:09 LTP 322.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:04:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:00 LTP 320.2 | waiting    
+[PE 13:05:01] Candle 13:00 O:308.15 H:322.6 L:307.5 C:320.2 EMA5:310.63 green=True high<EMA=False
+13:05:04 LTP 320.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:05:05] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:09 LTP 320.2 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:05:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:19 LTP 319.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:05:20] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:29 LTP 315.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:05:30] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:39 LTP 316.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:05:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:05:50 LTP 315.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:05:50] "GET /fetch_balance HTTP/1.1" 200 -
+13:06:00 LTP 314.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:06:00] "GET /fetch_balance HTTP/1.1" 200 -
+13:07:01 LTP 312.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:07:01] "GET /fetch_balance HTTP/1.1" 200 -
+13:08:01 LTP 314.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:08:02] "GET /fetch_balance HTTP/1.1" 200 -
+13:09:03 LTP 308.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:09:03] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:00 LTP 307.35 | waiting   
+[PE 13:10:01] Candle 13:05 O:318.75 H:320.2 L:307.35 C:307.35 EMA5:309.54 green=False high<EMA=False
+13:10:03 LTP 306.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:10:04] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:09 LTP 308.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:10:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:19 LTP 308.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:10:20] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:29 LTP 308.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:10:30] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:40 LTP 307.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:10:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:10:50 LTP 306.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:10:50] "GET /fetch_balance HTTP/1.1" 200 -
+13:11:00 LTP 305.3 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:11:00] "GET /fetch_balance HTTP/1.1" 200 -
+13:11:10 LTP 305.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:11:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:12:09 LTP 311.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:12:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:12:34 LTP 313.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:12:34] "GET /fetch_balance HTTP/1.1" 200 -
+13:12:39 LTP 313.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:12:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:12:49 LTP 310.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:12:50] "GET /fetch_balance HTTP/1.1" 200 -
+13:12:59 LTP 310.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:13:00] "GET /fetch_balance HTTP/1.1" 200 -
+13:13:10 LTP 310.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:13:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:13:20 LTP 312.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:13:20] "GET /fetch_balance HTTP/1.1" 200 -
+13:13:30 LTP 311.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:13:30] "GET /fetch_balance HTTP/1.1" 200 -
+13:13:40 LTP 313.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:13:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:14:09 LTP 314.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:14:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:15:00 LTP 313.0 | waiting    
+[PE 13:15:01] Candle 13:10 O:307.0 H:314.15 L:303.85 C:313.0 EMA5:310.69 green=True high<EMA=False
+13:15:08 LTP 312.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:15:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:16:09 LTP 310.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:16:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:17:09 LTP 309.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:17:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:18:09 LTP 314.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:18:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:19:09 LTP 316.65 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:19:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:20:00 LTP 315.0 | waiting    
+[PE 13:20:01] Candle 13:15 O:312.45 H:316.7 L:308.2 C:315.0 EMA5:312.13 green=True high<EMA=False
+13:20:08 LTP 315.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:20:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:21:09 LTP 316.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:21:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:22:08 LTP 310.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:22:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:23:09 LTP 311.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:23:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:24:09 LTP 309.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:24:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:25:01 LTP 310.55 | waiting   
+[PE 13:25:01] Candle 13:20 O:314.6 H:317.75 L:309.55 C:310.55 EMA5:311.60 green=False high<EMA=False
+13:25:09 LTP 310.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:25:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:26:08 LTP 308.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:26:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:27:09 LTP 307.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:27:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:28:08 LTP 309.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:28:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:29:09 LTP 308.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:29:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:30:01 LTP 310.25 | waiting   
+[PE 13:30:02] Candle 13:25 O:309.7 H:311.75 L:305.45 C:310.25 EMA5:311.15 green=True high<EMA=False
+13:30:08 LTP 310.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:30:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:31:09 LTP 311.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:31:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:32:08 LTP 311.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:32:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:33:09 LTP 310.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:33:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:34:08 LTP 310.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:34:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:35:01 LTP 309.8 | waiting    
+[PE 13:35:01] Candle 13:30 O:309.05 H:312.9 L:307.25 C:309.9 EMA5:310.73 green=True high<EMA=False
+13:35:09 LTP 311.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:35:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:36:09 LTP 315.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:36:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:37:09 LTP 317.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:37:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:38:09 LTP 318.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:38:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:39:09 LTP 315.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:39:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:40:01 LTP 316.45 | waiting   
+[PE 13:40:01] Candle 13:35 O:309.7 H:318.8 L:309.7 C:316.45 EMA5:312.64 green=True high<EMA=False
+13:40:09 LTP 316.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:40:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:41:08 LTP 318.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:41:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:41:42 LTP 317.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:41:42] "GET /fetch_balance HTTP/1.1" 200 -
+13:41:49 LTP 317.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:41:49] "GET /fetch_balance HTTP/1.1" 200 -
+13:41:59 LTP 317.05 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:41:59] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:09 LTP 316.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:42:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:19 LTP 316.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:42:19] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:29 LTP 313.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:42:29] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:39 LTP 313.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:42:39] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:49 LTP 313.0 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:42:49] "GET /fetch_balance HTTP/1.1" 200 -
+13:42:58 LTP 314.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:42:59] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:09 LTP 314.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:43:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:19 LTP 313.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:43:19] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:29 LTP 312.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:43:29] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:39 LTP 314.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:43:39] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:49 LTP 314.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:43:49] "GET /fetch_balance HTTP/1.1" 200 -
+13:43:59 LTP 316.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:43:59] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:09 LTP 316.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:44:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:19 LTP 316.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:44:19] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:29 LTP 313.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:44:29] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:39 LTP 314.7 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:44:39] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:48 LTP 314.7 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:44:49] "GET /fetch_balance HTTP/1.1" 200 -
+13:44:58 LTP 314.7 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:44:59] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:01 LTP 315.1 | waiting   
+[PE 13:45:01] Candle 13:40 O:316.4 H:318.9 L:312.55 C:314.7 EMA5:313.33 green=False high<EMA=False
+13:45:09 LTP 315.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:45:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:19 LTP 314.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:45:19] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:30 LTP 314.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:45:30] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:40 LTP 314.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:45:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:50 LTP 315.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:45:50] "GET /fetch_balance HTTP/1.1" 200 -
+13:45:59 LTP 314.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:46:00] "GET /fetch_balance HTTP/1.1" 200 -
+13:46:10 LTP 315.1 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:46:11] "GET /fetch_balance HTTP/1.1" 200 -
+13:46:19 LTP 314.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:46:20] "GET /fetch_balance HTTP/1.1" 200 -
+13:47:09 LTP 308.85 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:47:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:48:08 LTP 300.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:48:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:49:09 LTP 303.2 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:49:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:50:00 LTP 305.4 | waiting    
+[PE 13:50:01] Candle 13:45 O:315.1 H:315.75 L:299.0 C:305.4 EMA5:310.68 green=False high<EMA=False
+13:50:09 LTP 304.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:50:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:51:09 LTP 303.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:51:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:52:08 LTP 303.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:52:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:53:09 LTP 292.6 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:53:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:54:08 LTP 293.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:54:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:55:01 LTP 293.8 | waiting    
+[PE 13:55:01] Candle 13:50 O:303.75 H:304.65 L:287.25 C:293.8 EMA5:305.06 green=False high<EMA=True
+13:55:09 LTP 293.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:55:09] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:03 LTP 286.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:56:04] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:10 LTP 286.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:56:10] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:20 LTP 288.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:56:20] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:30 LTP 288.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:56:30] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:40 LTP 288.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:56:40] "GET /fetch_balance HTTP/1.1" 200 -
+13:56:50 LTP 288.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 13:56:50] "GET /fetch_balance HTTP/1.1" 200 -
+13:57:00 LTP 287.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:57:00] "GET /fetch_balance HTTP/1.1" 200 -
+13:58:01 LTP 282.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:58:01] "GET /fetch_balance HTTP/1.1" 200 -
+13:59:02 LTP 282.4 | waiting    
+192.168.29.127 - - [29/Dec/2026 13:59:02] "GET /fetch_balance HTTP/1.1" 200 -
+14:00:01 LTP 285.6 | waiting    
+[PE 14:00:01] Candle 13:55 O:292.8 H:293.55 L:280.5 C:285.6 EMA5:298.57 green=False high<EMA=True
+14:00:03 LTP 285.6 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:00:03] "GET /fetch_balance HTTP/1.1" 200 -
+14:01:03 LTP 283.45 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:01:04] "GET /fetch_balance HTTP/1.1" 200 -
+14:02:05 LTP 277.1 | waiting    
+192.168.29.127 - - [29/Dec/2026 14:02:05] "GET /fetch_balance HTTP/1.1" 200 -
+14:03:06 LTP 278.9 | waiting    
+192.168.29.127 - - [29/Dec/2026 14:03:06] "GET /fetch_balance HTTP/1.1" 200 -
+14:04:06 LTP 288.0 | waiting    
+192.168.29.127 - - [29/Dec/2026 14:04:07] "GET /fetch_balance HTTP/1.1" 200 -
+14:05:01 LTP 283.45 | waiting   
+[PE 14:05:01] Candle 14:00 O:286.0 H:290.45 L:275.15 C:283.45 EMA5:293.53 green=False high<EMA=True
+14:05:08 LTP 283.35 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:05:08] "GET /fetch_balance HTTP/1.1" 200 -
+14:06:09 LTP 283.95 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:06:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:07:09 LTP 283.55 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:07:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:08:08 LTP 281.25 | waiting   
+192.168.29.127 - - [29/Dec/2026 14:08:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:09:09 LTP 283.5 | waiting    
+192.168.29.127 - - [29/Dec/2026 14:09:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:10:00 LTP 293.05 | waiting   
+[PE 14:10:01] Candle 14:05 O:284.4 H:292.5 L:279.1 C:292.5 EMA5:293.19 green=True high<EMA=True
+
+[PE 14:10:01] ALERT: buy at 292.55, SL 279.10 (next candle only)
+
+[PE 14:10:01] [PAPER] BUY 4 lot(s) @ 294.20
+
+[PE 14:10:01] LONG 4 lot(s) @ 294.20 | SL 279.10 | Target 316.85 | used 76,492 | risk 3,926
+14:10:08 LTP 295.8 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:10:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:11:09 LTP 293.8 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:11:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:12:09 LTP 288.55 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:12:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:13:08 LTP 288.3 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:13:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:14:09 LTP 293.35 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:14:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:21:08 LTP 311.25 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:21:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:22:09 LTP 310.85 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:22:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:23:09 LTP 313.2 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:23:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:24:08 LTP 311.9 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:24:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:25:09 LTP 309.85 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:25:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:26:09 LTP 308.0 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:26:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:27:08 LTP 307.15 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:27:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:28:09 LTP 305.7 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:28:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:29:09 LTP 306.05 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:29:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:30:09 LTP 306.45 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:30:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:31:10 LTP 305.95 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:31:11] "GET /fetch_balance HTTP/1.1" 200 -
+14:32:09 LTP 305.35 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:32:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:33:08 LTP 304.2 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:33:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:34:09 LTP 305.8 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:34:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:35:09 LTP 314.0 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:35:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:36:09 LTP 311.65 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:36:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:37:09 LTP 307.0 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:37:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:38:09 LTP 307.4 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:38:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:39:09 LTP 306.25 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:39:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:40:09 LTP 304.15 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:40:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:41:09 LTP 303.05 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:41:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:42:09 LTP 300.35 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:42:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:43:09 LTP 305.05 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:43:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:44:09 LTP 305.75 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:44:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:45:08 LTP 307.0 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:45:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:46:09 LTP 310.0 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:46:09] "GET /fetch_balance HTTP/1.1" 200 -
+14:47:52 LTP 307.55 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:47:52] "GET /fetch_balance HTTP/1.1" 200 -
+14:50:41 LTP 303.6 | IN POSITION    
+192.168.29.127 - - [29/Dec/2026 14:50:42] "GET /fetch_balance HTTP/1.1" 200 -
+14:50:48 LTP 303.6 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:50:49] "GET /fetch_balance HTTP/1.1" 200 -
+14:50:59 LTP 303.35 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:50:59] "GET /fetch_balance HTTP/1.1" 200 -
+14:51:10 LTP 302.15 | IN POSITION   
+192.168.29.127 - - [29/Dec/2026 14:51:10] "GET /fetch_balance HTTP/1.1" 200 -
+15:01:50 LTP 316.6 | IN POSITION    
+[PE 15:01:50] [PAPER] SELL 4 lot(s) @ 317.00
+
+[PE 15:01:50] TARGET_HIT: sold 4 lot(s) @ 317.00 | gross P&L +5928.00 | total +5928.00
+15:05:00 LTP 310.0 | waiting    
+[PE 15:05:01] Candle 15:00 O:314.05 H:317.15 L:309.55 C:310.0 EMA5:308.13 green=False high<EMA=False
+15:10:00 LTP 306.75 | waiting   
+[PE 15:10:01] Candle 15:05 O:310.05 H:312.95 L:305.05 C:306.75 EMA5:307.67 green=False high<EMA=False
+15:15:01 LTP 306.75 | waiting   
+[PE 15:15:02] Candle 15:10 O:307.2 H:310.4 L:305.4 C:307.8 EMA5:307.71 green=True high<EMA=False
+15:16:44 LTP 309.75 | waiting   
+192.168.29.127 - - [29/Dec/2026 15:16:45] "GET /fetch_balance HTTP/1.1" 200 -
+15:16:49 LTP 308.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 15:16:49] "GET /fetch_balance HTTP/1.1" 200 -
+15:16:58 LTP 309.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 15:16:59] "GET /fetch_balance HTTP/1.1" 200 -
+15:17:09 LTP 309.15 | waiting   
+192.168.29.127 - - [29/Dec/2026 15:17:10] "GET /fetch_balance HTTP/1.1" 200 -
+15:17:20 LTP 306.8 | waiting    
+192.168.29.127 - - [29/Dec/2026 15:17:20] "GET /fetch_balance HTTP/1.1" 200 -
